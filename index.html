@@ -1,0 +1,2620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing Mastery | Elite Freelance Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&family=Poppins:wght@200;300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6e45e2;
+            --secondary: #88d3ce;
+            --accent: #ff7e5f;
+            --dark: #1a1a2e;
+            --light: #f8f9fa;
+            --text-gradient: linear-gradient(45deg, #6e45e2, #88d3ce, #ff7e5f);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Animated Background */
+        .bg-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .bg-animation::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 50%, rgba(110, 69, 226, 0.15) 0%, rgba(26, 26, 46, 1) 70%);
+            animation: pulse 15s infinite alternate;
+        }
+
+        .bg-animation::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+            opacity: 0.05;
+            mix-blend-mode: overlay;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            100% { transform: scale(1.1); opacity: 1; }
+        }
+
+        /* Floating Particles */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        /* Header with Advanced Animation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            transition: all 0.5s ease;
+            backdrop-filter: blur(10px);
+            background: rgba(26, 26, 46, 0.7);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        header.scrolled {
+            padding: 15px 5%;
+            background: rgba(26, 26, 46, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: transparent;
+            background: var(--text-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: gradientShift 8s ease infinite;
+            background-size: 300% 300%;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .logo i {
+            margin-right: 10px;
+            font-size: 2rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+            position: relative;
+        }
+
+        nav ul li a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .nav-btn {
+            padding: 10px 25px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(110, 69, 226, 0.4);
+        }
+
+        .nav-btn:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 126, 95, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 600px;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            color: transparent;
+            background: var(--text-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: gradientShift 8s ease infinite;
+            background-size: 300% 300%;
+        }
+
+        .typewriter {
+            border-right: 3px solid var(--accent);
+            white-space: nowrap;
+            overflow: hidden;
+            display: inline-block;
+            animation: blinkCursor 0.75s step-end infinite;
+        }
+
+        @keyframes blinkCursor {
+            from, to { border-color: transparent; }
+            50% { border-color: var(--accent); }
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 5px 20px rgba(110, 69, 226, 0.4);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255, 126, 95, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .hero-image {
+            position: absolute;
+            right: 10%;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 500px;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Floating Elements */
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .floating-element {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            animation: floatElement 15s infinite linear;
+        }
+
+        @keyframes floatElement {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-50px) rotate(180deg); }
+            100% { transform: translateY(0) rotate(360deg); }
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 100px 10%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin: 0 10%;
+            position: relative;
+            z-index: 1;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        .stat-item {
+            text-align: center;
+            min-width: 200px;
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: transparent;
+            background: var(--text-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: gradientShift 8s ease infinite;
+            background-size: 300% 300%;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.8;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 150px 10% 100px;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: transparent;
+            background: var(--text-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: gradientShift 8s ease infinite;
+            background-size: 300% 300%;
+        }
+
+        .section-title p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.5s ease;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(110, 69, 226, 0.1), rgba(136, 211, 206, 0.1));
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 126, 95, 0.3);
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            color: var(--accent);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            opacity: 0.8;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .service-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .service-link i {
+            margin-left: 5px;
+            transition: transform 0.3s ease;
+        }
+
+        .service-link:hover {
+            color: var(--secondary);
+        }
+
+        .service-link:hover i {
+            transform: translateX(5px);
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            overflow-y: auto;
+            backdrop-filter: blur(10px);
+        }
+
+        .modal-content {
+            background: var(--dark);
+            margin: 5% auto;
+            padding: 40px;
+            border-radius: 15px;
+            width: 80%;
+            max-width: 800px;
+            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            animation: modalFadeIn 0.5s ease;
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 1.5rem;
+            color: var(--light);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .close-modal:hover {
+            color: var(--accent);
+            transform: rotate(90deg);
+        }
+
+        .modal-header {
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        .modal-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 30px;
+            font-size: 2rem;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .modal-title h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: var(--accent);
+        }
+
+        .modal-title p {
+            opacity: 0.8;
+        }
+
+        .modal-body {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .modal-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--secondary);
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .modal-section h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--accent);
+            border-radius: 3px;
+        }
+
+        .modal-section ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .modal-section li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .modal-section li::before {
+            content: '▹';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        .modal-footer {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .modal-btn {
+            padding: 15px 40px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(110, 69, 226, 0.4);
+        }
+
+        .modal-btn:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 126, 95, 0.4);
+        }
+
+        /* Portfolio Section */
+        .portfolio {
+            padding: 100px 10%;
+            background: rgba(255, 255, 255, 0.03);
+            position: relative;
+        }
+
+        .portfolio::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+            opacity: 0.03;
+            z-index: -1;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .portfolio-item {
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            height: 250px;
+            transition: all 0.5s ease;
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(26, 26, 46, 0.9), transparent);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .portfolio-overlay h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            transform: translateY(20px);
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-overlay p {
+            transform: translateY(20px);
+            transition: transform 0.5s ease 0.1s;
+            opacity: 0.8;
+        }
+
+        .portfolio-item:hover .portfolio-overlay h3,
+        .portfolio-item:hover .portfolio-overlay p {
+            transform: translateY(0);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 150px 10% 100px;
+            position: relative;
+        }
+
+        .testimonials-slider {
+            margin-top: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-slide {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 15px;
+            padding: 40px;
+            margin: 0 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            transition: all 0.5s ease;
+        }
+
+        .testimonial-slide:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            border-color: var(--accent);
+        }
+
+        .testimonial-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .testimonial-content::before {
+            content: '"';
+            font-size: 5rem;
+            position: absolute;
+            top: -30px;
+            left: -20px;
+            opacity: 0.1;
+            font-family: serif;
+            line-height: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 20px;
+        }
+
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .author-info p {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* CTA Section */
+        .cta {
+            padding: 150px 10%;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(110, 69, 226, 0.1), rgba(136, 211, 206, 0.1));
+            z-index: -1;
+        }
+
+        .cta h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            color: transparent;
+            background: var(--text-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: gradientShift 8s ease infinite;
+            background-size: 300% 300%;
+        }
+
+        .cta p {
+            max-width: 700px;
+            margin: 0 auto 40px;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .cta-btn {
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(110, 69, 226, 0.5);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, var(--primary), var(--accent));
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(110, 69, 226, 0.7);
+        }
+
+        .cta-btn:hover::before {
+            opacity: 1;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 100px 10% 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: white;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--accent);
+            border-radius: 3px;
+        }
+
+        .footer-column p {
+            opacity: 0.8;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-links a i {
+            margin-right: 10px;
+            color: var(--accent);
+            font-size: 0.8rem;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+            color: var(--accent);
+            transform: translateX(5px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+            text-align: center;
+            opacity: 0.7;
+        }
+
+        .footer-wave {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" fill="%236e45e2" opacity=".25"/><path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" fill="%23ff7e5f" opacity=".5"/><path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" fill="%2388d3ce"/></svg>') repeat-x;
+            background-size: 1200px 100px;
+            animation: wave 20s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes wave {
+            0% { background-position-x: 0; }
+            100% { background-position-x: 1200px; }
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            position: fixed;
+            top: 50%;
+            right: 30px;
+            transform: translateY(-50%);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .scroll-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .scroll-dot.active {
+            background: var(--accent);
+            transform: scale(1.3);
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1200px) {
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .hero-image {
+                width: 400px;
+                height: 400px;
+            }
+            
+            .modal-body {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 150px;
+                height: auto;
+                padding-bottom: 100px;
+            }
+            
+            .hero-content {
+                max-width: 100%;
+                margin-bottom: 50px;
+            }
+            
+            .hero-btns {
+                justify-content: center;
+            }
+            
+            .hero-image {
+                position: relative;
+                right: auto;
+                top: auto;
+                transform: none;
+                margin: 0 auto;
+            }
+            
+            .stats {
+                margin: 0 5%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 15px 5%;
+            }
+            
+            .logo {
+                font-size: 1.5rem;
+            }
+            
+            .logo i {
+                font-size: 1.5rem;
+            }
+            
+            nav ul li {
+                margin-left: 15px;
+            }
+            
+            .nav-btn {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .btn {
+                padding: 12px 25px;
+                font-size: 0.9rem;
+            }
+            
+            .hero-image {
+                width: 300px;
+                height: 300px;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .scroll-indicator {
+                right: 15px;
+            }
+            
+            .modal-content {
+                width: 90%;
+                padding: 30px 20px;
+            }
+            
+            .modal-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .modal-icon {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <div class="particles" id="particles-js"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <a href="#" class="logo"><i class="fas fa-rocket"></i>DigitalPro</a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button class="nav-btn">Get Started</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Transform Your <span class="typewriter" id="typewriter"></span></h1>
+            <p>Premium digital marketing solutions tailored to elevate your brand, drive traffic, and maximize conversions with cutting-edge strategies.</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn btn-primary">Explore Services</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Digital Marketing">
+        </div>
+        <div class="floating-elements">
+            <div class="floating-element" style="width: 100px; height: 100px; top: 20%; left: 5%;"></div>
+            <div class="floating-element" style="width: 150px; height: 150px; top: 70%; left: 80%;"></div>
+            <div class="floating-element" style="width: 80px; height: 80px; top: 40%; left: 70%;"></div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-item">
+            <div class="stat-number" data-count="250">0</div>
+            <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-count="250">0</div>
+            <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-count="95">0</div>
+            <div class="stat-label">Success Rate</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-count="3">0</div>
+            <div class="stat-label">Years Experience</div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-title">
+            <h2>Premium Digital Marketing Services</h2>
+            <p>Comprehensive solutions to grow your online presence, engage your audience, and drive measurable results across all digital channels.</p>
+        </div>
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>SEO Specialist</h3>
+                <p>Comprehensive search engine optimization to improve your website's visibility and organic traffic through technical, on-page, and off-page strategies.</p>
+                <div class="service-link" onclick="openModal('SEO Specialist', 'fas fa-search', 
+                'Search Engine Optimization (SEO) is the process of improving your website to increase its visibility when people search for products or services related to your business in search engines like Google.',
+                ['Keyword research and analysis', 'On-page optimization (meta tags, content, etc.)', 'Technical SEO audits and fixes', 'Link building and off-page SEO', 'Local SEO optimization', 'SEO reporting and analytics'],
+                'SEO helps your business appear in front of the right audience when they\'re actively searching for your products or services. I use a combination of technical expertise and content strategy to improve search rankings and drive qualified traffic to your website.',
+                'Typically, SEO projects start with a comprehensive audit, followed by implementation of recommendations and ongoing optimization. Results can be seen within 3-6 months with consistent effort.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-ad"></i>
+                </div>
+                <h3>PPC Specialist</h3>
+                <p>Strategic pay-per-click advertising campaigns across Google Ads, Bing Ads, and social platforms to drive targeted traffic and maximize ROI.</p>
+                <div class="service-link" onclick="openModal('PPC Specialist', 'fas fa-ad', 
+                'Pay-Per-Click (PPC) advertising allows you to reach potential customers through paid ads on search engines and social media platforms.',
+                ['Google Ads campaign setup and management', 'Keyword research and selection', 'Ad copy creation and optimization', 'Landing page optimization', 'Conversion tracking implementation', 'Regular performance analysis and optimization'],
+                'PPC provides immediate visibility in search results and social platforms. I create data-driven campaigns that target your ideal customers with compelling ads designed to convert.',
+                'PPC campaigns can be launched within days and start driving traffic immediately. Ongoing optimization ensures your budget is spent efficiently to maximize conversions.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Social Media Manager</h3>
+                <p>End-to-end social media management including content strategy, community engagement, and performance analytics across all major platforms.</p>
+                <div class="service-link" onclick="openModal('Social Media Manager', 'fas fa-users', 
+                'Social media management involves creating, scheduling, analyzing, and engaging with content posted on social media platforms to grow your brand\'s online presence.',
+                ['Social media strategy development', 'Content calendar creation', 'Post creation and scheduling', 'Community management and engagement', 'Performance tracking and reporting', 'Influencer outreach and collaboration'],
+                'I develop customized social media strategies that align with your brand voice and business goals, helping you build meaningful connections with your audience.',
+                'Social media management is an ongoing service with content typically planned and scheduled monthly. Initial strategy development takes 2-4 weeks.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 4 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Email Marketing Specialist</h3>
+                <p>Data-driven email marketing campaigns with segmentation, automation, and A/B testing to nurture leads and boost customer retention.</p>
+                <div class="service-link" onclick="openModal('Email Marketing Specialist', 'fas fa-envelope', 
+                'Email marketing is one of the most effective digital marketing channels for nurturing leads and maintaining customer relationships.',
+                ['Email campaign strategy development', 'List segmentation and management', 'Email template design', 'Automated email sequence setup', 'A/B testing and optimization', 'Performance analytics and reporting'],
+                'I create targeted email campaigns that deliver the right message to the right audience at the right time, helping you convert leads and retain customers.',
+                'Email marketing campaigns can be set up within weeks, with automation sequences providing ongoing engagement. Performance is continuously monitored and optimized.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 5 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Content Marketing Manager</h3>
+                <p>Strategic content creation and distribution across multiple channels to attract, engage, and convert your target audience.</p>
+                <div class="service-link" onclick="openModal('Content Marketing Manager', 'fas fa-chart-line', 
+                'Content marketing focuses on creating and distributing valuable, relevant content to attract and retain a clearly defined audience.',
+                ['Content strategy development', 'Editorial calendar creation', 'Blog post and article writing', 'Content repurposing for multiple channels', 'SEO-optimized content creation', 'Performance measurement and optimization'],
+                'I develop content strategies that establish your brand as an authority in your industry while driving organic traffic and engagement.',
+                'Content marketing is a long-term strategy with initial planning taking 4-6 weeks. Content production and distribution is ongoing, with results compounding over time.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 6 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <h3>E-commerce Marketing</h3>
+                <p>Specialized marketing solutions for online stores including product listing optimization, retargeting, and conversion rate optimization.</p>
+                <div class="service-link" onclick="openModal('E-commerce Marketing', 'fas fa-shopping-cart', 
+                'E-commerce marketing focuses on driving traffic, conversions, and repeat purchases for online stores.',
+                ['Product listing optimization', 'Shopping feed management', 'Retargeting campaign setup', 'Conversion rate optimization', 'Abandoned cart recovery', 'Loyalty program development'],
+                'I help e-commerce businesses attract more qualified visitors and convert them into paying customers through targeted marketing strategies.',
+                'E-commerce marketing initiatives can be implemented within weeks, with optimizations made continuously based on performance data.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 7 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </div>
+                <h3>Facebook Ads Specialist</h3>
+                <p>Expert Facebook and Instagram advertising campaigns to target your ideal customers and drive conversions.</p>
+                <div class="service-link" onclick="openModal('Facebook Ads Specialist', 'fab fa-facebook-f', 
+                'Facebook and Instagram advertising allows precise targeting of your ideal customers based on demographics, interests, and behaviors.',
+                ['Audience research and segmentation', 'Ad creative development', 'Campaign setup and optimization', 'A/B testing of ad variations', 'Conversion tracking implementation', 'Performance analysis and scaling'],
+                'I create high-converting Facebook and Instagram ad campaigns that reach your target audience with compelling messaging designed to drive action.',
+                'Facebook ad campaigns can be launched within days, with initial results available within a week. Ongoing optimization improves performance over time.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 8 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <h3>Instagram Marketing Specialist</h3>
+                <p>Strategic Instagram growth and engagement strategies including content creation, hashtag strategy, and influencer collaborations.</p>
+                <div class="service-link" onclick="openModal('Instagram Marketing Specialist', 'fab fa-instagram', 
+                'Instagram marketing focuses on building brand awareness and engagement through visually compelling content.',
+                ['Instagram content strategy', 'Hashtag research and strategy', 'Reels and Stories content creation', 'Influencer outreach and collaboration', 'Engagement growth tactics', 'Performance analytics and optimization'],
+                'I help brands develop an authentic Instagram presence that attracts and engages their target audience through strategic content and community building.',
+                'Instagram marketing requires consistent effort, with initial strategy development taking 2-3 weeks. Growth and engagement build over several months.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 9 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-youtube"></i>
+                </div>
+                <h3>YouTube Marketing Manager</h3>
+                <p>Comprehensive YouTube channel growth strategies including content planning, SEO optimization, and audience development.</p>
+                <div class="service-link" onclick="openModal('YouTube Marketing Manager', 'fab fa-youtube', 
+                'YouTube marketing helps businesses grow their audience and visibility through video content on the world\'s second largest search engine.',
+                ['YouTube channel strategy', 'Video content planning', 'Title and description optimization', 'Thumbnail design', 'Audience engagement tactics', 'Analytics and performance tracking'],
+                'I develop YouTube marketing strategies that help your videos rank higher in search results and reach your target audience effectively.',
+                'YouTube marketing is a long-term strategy, with initial setup taking 2-4 weeks. Consistent content production is key to building an audience.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 10 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-youtube"></i>
+                </div>
+                <h3>YouTube SEO Specialist</h3>
+                <p>Optimization of YouTube videos and channels to improve visibility in search results and recommended videos.</p>
+                <div class="service-link" onclick="openModal('YouTube SEO Specialist', 'fab fa-youtube', 
+                'YouTube SEO focuses on optimizing videos and channels to rank higher in YouTube and Google search results.',
+                ['Keyword research for video topics', 'Title and description optimization', 'Tag strategy development', 'Engagement metric improvement', 'Playlist optimization', 'Channel authority building'],
+                'I help your videos get discovered by the right audience through strategic optimization techniques that improve rankings and recommendations.',
+                'YouTube SEO optimizations can be implemented quickly, but results typically build over several weeks as the algorithm evaluates performance.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 11 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-tiktok"></i>
+                </div>
+                <h3>TikTok Marketing Specialist</h3>
+                <p>Viral TikTok content strategies to grow your brand's presence and engage with younger audiences.</p>
+                <div class="service-link" onclick="openModal('TikTok Marketing Specialist', 'fab fa-tiktok', 
+                'TikTok marketing leverages short-form video content to build brand awareness and engagement with Gen Z and Millennial audiences.',
+                ['TikTok content strategy', 'Trend analysis and participation', 'Hashtag challenge creation', 'Influencer collaboration', 'Paid advertising strategy', 'Performance analytics'],
+                'I create TikTok marketing strategies that help your brand connect with younger audiences through authentic, engaging content.',
+                'TikTok campaigns can launch quickly, with viral potential leading to rapid growth when content resonates with the audience.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 12 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h3>WhatsApp Marketing Specialist</h3>
+                <p>Strategic use of WhatsApp for business communication, customer support, and marketing campaigns.</p>
+                <div class="service-link" onclick="openModal('WhatsApp Marketing Specialist', 'fab fa-whatsapp', 
+                'WhatsApp marketing enables direct, personalized communication with customers through the world\'s most popular messaging app.',
+                ['WhatsApp Business setup', 'Broadcast list management', 'Automated message sequences', 'Customer support integration', 'Campaign strategy development', 'Performance tracking'],
+                'I help businesses leverage WhatsApp to build stronger customer relationships and drive engagement through personalized messaging.',
+                'WhatsApp marketing campaigns can be implemented within days, with automation providing ongoing customer engagement.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 13 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </div>
+                <h3>LinkedIn Marketing Specialist</h3>
+                <p>Professional LinkedIn strategies for B2B lead generation, employer branding, and thought leadership.</p>
+                <div class="service-link" onclick="openModal('LinkedIn Marketing Specialist', 'fab fa-linkedin-in', 
+                'LinkedIn marketing helps B2B companies and professionals build authority and generate leads through the world\'s largest professional network.',
+                ['LinkedIn profile optimization', 'Content strategy for posts and articles', 'LinkedIn advertising campaign management', 'Lead generation through InMail', 'Employee advocacy program setup', 'Analytics and performance tracking'],
+                'I develop LinkedIn marketing strategies that position you or your company as an industry leader while generating qualified business opportunities.',
+                'LinkedIn marketing requires consistent effort, with initial setup taking 2-3 weeks. Results build over several months of regular activity.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 14 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-pinterest-p"></i>
+                </div>
+                <h3>Pinterest Marketing Specialist</h3>
+                <p>Strategic Pinterest marketing to drive website traffic and sales through visual discovery.</p>
+                <div class="service-link" onclick="openModal('Pinterest Marketing Specialist', 'fab fa-pinterest-p', 
+                'Pinterest marketing leverages visual content to drive traffic and sales, particularly effective for lifestyle, fashion, home, and food businesses.',
+                ['Pinterest account optimization', 'Pin design and creation', 'Keyword-rich descriptions', 'Board strategy development', 'Pinterest advertising', 'Analytics and performance tracking'],
+                'I help businesses optimize their Pinterest presence to attract highly motivated buyers through strategic visual content.',
+                'Pinterest marketing requires consistent pinning, with initial setup taking 2-3 weeks. Traffic typically grows over several months.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 15 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-twitter"></i>
+                </div>
+                <h3>Twitter/X Marketing Specialist</h3>
+                <p>Strategic Twitter/X marketing for real-time engagement, brand awareness, and customer service.</p>
+                <div class="service-link" onclick="openModal('Twitter/X Marketing Specialist', 'fab fa-twitter', 
+                'Twitter/X marketing focuses on real-time engagement, news dissemination, and customer interaction through short-form content.',
+                ['Twitter profile optimization', 'Content calendar development', 'Hashtag strategy', 'Engagement and community building', 'Twitter advertising', 'Analytics and performance tracking'],
+                'I help brands develop an authentic Twitter/X presence that engages their audience and amplifies their messaging.',
+                'Twitter marketing requires daily activity, with initial strategy development taking 1-2 weeks. Engagement builds over time.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 16 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-snapchat-ghost"></i>
+                </div>
+                <h3>Snapchat Marketing Specialist</h3>
+                <p>Creative Snapchat strategies to engage younger audiences through ephemeral content.</p>
+                <div class="service-link" onclick="openModal('Snapchat Marketing Specialist', 'fab fa-snapchat-ghost', 
+                'Snapchat marketing helps brands connect with Gen Z and Millennial audiences through creative, ephemeral content.',
+                ['Snapchat account setup', 'Lens and filter creation', 'Story content strategy', 'Influencer collaborations', 'Snapchat advertising', 'Performance analytics'],
+                'I develop Snapchat marketing strategies that help brands authentically engage younger audiences through creative content.',
+                'Snapchat campaigns can launch quickly, with content produced weekly or daily to maintain engagement.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 17 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-newspaper"></i>
+                </div>
+                <h3>Content Marketing Manager</h3>
+                <p>Strategic planning and execution of content marketing initiatives across multiple channels.</p>
+                <div class="service-link" onclick="openModal('Content Marketing Manager', 'fas fa-newspaper', 
+                'Content marketing focuses on creating and distributing valuable content to attract and retain customers.',
+                ['Content strategy development', 'Editorial calendar creation', 'Content creation and curation', 'Multi-channel distribution', 'Performance measurement', 'Content optimization'],
+                'I develop comprehensive content marketing strategies that establish your brand as an authority while driving measurable business results.',
+                'Content marketing is a long-term strategy with initial planning taking 4-6 weeks. Results compound over time with consistent execution.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 18 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-chess"></i>
+                </div>
+                <h3>Content Strategist</h3>
+                <p>Development of comprehensive content strategies aligned with business objectives.</p>
+                <div class="service-link" onclick="openModal('Content Strategist', 'fas fa-chess', 
+                'Content strategy involves planning the creation, delivery, and governance of useful, usable content.',
+                ['Audience research and personas', 'Content audit and gap analysis', 'Messaging framework development', 'Content governance planning', 'Editorial strategy', 'Measurement framework'],
+                'I create content strategies that align with your business goals and resonate with your target audience across all touchpoints.',
+                'Content strategy development typically takes 4-8 weeks, with implementation being an ongoing process.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 19 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-pen-fancy"></i>
+                </div>
+                <h3>Content Writer</h3>
+                <p>High-quality content creation for websites, blogs, and marketing materials.</p>
+                <div class="service-link" onclick="openModal('Content Writer', 'fas fa-pen-fancy', 
+                'Professional content writing that engages your audience and communicates your brand message effectively.',
+                ['Blog post writing', 'Website copywriting', 'Case study development', 'Whitepaper creation', 'Newsletter content', 'Editing and proofreading'],
+                'I create compelling, well-researched content that resonates with your target audience and supports your marketing goals.',
+                'Content writing projects can be completed within days or weeks depending on scope and research requirements.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 20 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>SEO Content Writer</h3>
+                <p>Content creation optimized for search engines while maintaining readability and engagement.</p>
+                <div class="service-link" onclick="openModal('SEO Content Writer', 'fas fa-search', 
+                'SEO content writing combines engaging copy with search engine optimization techniques to drive organic traffic.',
+                ['Keyword research', 'SEO-optimized article writing', 'Content structure optimization', 'Internal linking strategy', 'Content refresh and updating', 'Performance tracking'],
+                'I create content that ranks well in search engines while providing genuine value to your audience.',
+                'SEO content writing projects can be completed within days or weeks, with rankings improving over several months.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 21 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-pen"></i>
+                </div>
+                <h3>Copywriter</h3>
+                <p>Persuasive copywriting for ads, landing pages, emails, and other marketing materials.</p>
+                <div class="service-link" onclick="openModal('Copywriter', 'fas fa-pen', 
+                'Professional copywriting that converts visitors into customers through compelling messaging.',
+                ['Advertising copywriting', 'Landing page optimization', 'Email copywriting', 'Product description writing', 'Tagline and slogan creation', 'Conversion-focused editing'],
+                'I craft persuasive copy that speaks directly to your target audience and drives them to take action.',
+                'Copywriting projects can be completed within days or weeks depending on scope and research requirements.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 22 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <h3>Technical Writer</h3>
+                <p>Clear and concise technical documentation for products, services, and processes.</p>
+                <div class="service-link" onclick="openModal('Technical Writer', 'fas fa-file-alt', 
+                'Technical writing translates complex information into clear, accessible documentation.',
+                ['User manual creation', 'API documentation', 'Process documentation', 'Knowledge base articles', 'Technical blog posts', 'Editing and standardization'],
+                'I create technical documentation that helps users understand and effectively use your products or services.',
+                'Technical writing projects can be completed within weeks depending on complexity and subject matter.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 23 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <h3>Email Marketing Specialist</h3>
+                <p>Strategic email campaigns to nurture leads and engage customers.</p>
+                <div class="service-link" onclick="openModal('Email Marketing Specialist', 'fas fa-envelope-open-text', 
+                'Email marketing is one of the most effective digital marketing channels for nurturing leads and maintaining customer relationships.',
+                ['Email campaign strategy', 'List segmentation', 'Template design', 'Automation setup', 'A/B testing', 'Performance analytics'],
+                'I create targeted email campaigns that deliver the right message to the right audience at the right time.',
+                'Email marketing campaigns can be set up within weeks, with automation providing ongoing engagement.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 24 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>Marketing Automation Specialist</h3>
+                <p>Setup and optimization of marketing automation workflows to streamline customer journeys.</p>
+                <div class="service-link" onclick="openModal('Marketing Automation Specialist', 'fas fa-robot', 
+                'Marketing automation streamlines and automates marketing tasks and workflows to increase efficiency and personalization.',
+                ['Marketing automation platform setup', 'Lead nurturing workflows', 'Behavioral triggering', 'CRM integration', 'Performance tracking', 'Optimization'],
+                'I implement marketing automation systems that deliver personalized experiences at scale while saving you time and resources.',
+                'Marketing automation implementation typically takes 4-8 weeks, with ongoing optimization based on performance data.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 25 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <h3>Digital Marketing Analyst</h3>
+                <p>Data-driven analysis of marketing performance to optimize strategies and ROI.</p>
+                <div class="service-link" onclick="openModal('Digital Marketing Analyst', 'fas fa-chart-bar', 
+                'Digital marketing analysis provides insights into campaign performance to inform data-driven decisions.',
+                ['KPI identification', 'Data collection setup', 'Performance reporting', 'ROI analysis', 'A/B test design', 'Recommendation development'],
+                'I help you understand what\'s working in your marketing efforts and where to focus for maximum impact.',
+                'Analytics projects can range from one-time audits to ongoing performance monitoring and optimization.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 26 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-chart-pie"></i>
+                </div>
+                <h3>Web Analytics Specialist</h3>
+                <p>Implementation and analysis of web analytics to understand user behavior and optimize conversions.</p>
+                <div class="service-link" onclick="openModal('Web Analytics Specialist', 'fas fa-chart-pie', 
+                'Web analytics provides insights into how users interact with your website to inform optimization decisions.',
+                ['Google Analytics implementation', 'Goal and event tracking', 'Custom reporting', 'User behavior analysis', 'Conversion funnel analysis', 'Recommendation development'],
+                'I help you understand your website visitors\' behavior and identify opportunities to improve user experience and conversions.',
+                'Web analytics setup can be completed within days, with ongoing analysis providing continuous optimization opportunities.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 27 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-exchange-alt"></i>
+                </div>
+                <h3>CRO Specialist</h3>
+                <p>Conversion rate optimization to maximize the percentage of visitors who take desired actions.</p>
+                <div class="service-link" onclick="openModal('CRO Specialist', 'fas fa-exchange-alt', 
+                'Conversion rate optimization (CRO) systematically improves the percentage of website visitors who complete desired actions.',
+                ['Conversion audit', 'User testing', 'A/B and multivariate testing', 'Landing page optimization', 'Checkout process optimization', 'Personalization strategy'],
+                'I use data and testing to identify and implement improvements that increase your website\'s conversion rates.',
+                'CRO is an ongoing process, with initial audits taking 2-4 weeks and continuous testing providing incremental improvements.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 28 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-ad"></i>
+                </div>
+                <h3>Digital Advertising Manager</h3>
+                <p>Comprehensive management of digital advertising campaigns across multiple platforms.</p>
+                <div class="service-link" onclick="openModal('Digital Advertising Manager', 'fas fa-ad', 
+                'Digital advertising management oversees paid campaigns across search, social, display, and other digital channels.',
+                ['Campaign strategy', 'Budget allocation', 'Ad creative development', 'Platform management', 'Performance monitoring', 'ROI optimization'],
+                'I manage your digital advertising to ensure your budget is spent effectively across the most impactful channels.',
+                'Advertising management is typically an ongoing service with campaigns continuously optimized based on performance.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 29 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+                <h3>Paid Media Specialist</h3>
+                <p>Strategic management of paid media campaigns across digital channels.</p>
+                <div class="service-link" onclick="openModal('Paid Media Specialist', 'fas fa-money-bill-wave', 
+                'Paid media specialists manage advertising budgets across digital channels to maximize ROI.',
+                ['Media planning', 'Budget allocation', 'Campaign setup', 'Bid management', 'Performance analysis', 'Optimization'],
+                'I ensure your paid media budget is invested in the most effective channels and campaigns for your business goals.',
+                'Paid media management is typically an ongoing service with continuous optimization based on performance data.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 30 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Paid Social Media Specialist</h3>
+                <p>Expert management of paid advertising campaigns on social media platforms.</p>
+                <div class="service-link" onclick="openModal('Paid Social Media Specialist', 'fas fa-users', 
+                'Paid social media advertising targets specific audiences on platforms like Facebook, Instagram, LinkedIn, and Twitter.',
+                ['Audience research', 'Ad creative development', 'Campaign setup', 'Budget management', 'Performance tracking', 'Optimization'],
+                'I create and manage social media ad campaigns that reach your ideal customers with compelling messaging.',
+                'Paid social campaigns can launch quickly, with optimizations made continuously based on performance.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 31 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <h3>Growth Hacker</h3>
+                <p>Creative, data-driven strategies to rapidly grow user bases and revenue.</p>
+                <div class="service-link" onclick="openModal('Growth Hacker', 'fas fa-seedling', 
+                'Growth hacking combines marketing, data analysis, and engineering to achieve rapid business growth.',
+                ['Growth strategy', 'Experimentation framework', 'Viral loop creation', 'Retention optimization', 'Referral program development', 'Scalable acquisition'],
+                'I implement creative, data-driven growth strategies that help startups and digital businesses scale quickly.',
+                'Growth hacking initiatives can range from quick experiments to comprehensive programs implemented over months.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 32 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3>Affiliate Marketing Manager</h3>
+                <p>Development and management of affiliate marketing programs to drive sales.</p>
+                <div class="service-link" onclick="openModal('Affiliate Marketing Manager', 'fas fa-handshake', 
+                'Affiliate marketing leverages third-party publishers to promote your products or services for a commission.',
+                ['Program strategy', 'Affiliate recruitment', 'Commission structure', 'Performance tracking', 'Affiliate relations', 'Optimization'],
+                'I build and manage affiliate programs that expand your reach through trusted partners while maintaining profitability.',
+                'Affiliate program setup takes 4-8 weeks, with ongoing management driving continuous growth.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 33 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>Influencer Marketing Manager</h3>
+                <p>Strategic partnerships with influencers to amplify brand messaging.</p>
+                <div class="service-link" onclick="openModal('Influencer Marketing Manager', 'fas fa-star', 
+                'Influencer marketing leverages individuals with engaged followings to promote your brand authentically.',
+                ['Influencer identification', 'Outreach strategy', 'Campaign management', 'Content coordination', 'Performance tracking', 'Relationship management'],
+                'I connect your brand with the right influencers to reach your target audience through authentic partnerships.',
+                'Influencer campaigns can launch within weeks, with ongoing programs building long-term relationships.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 34 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h3>Community Manager</h3>
+                <p>Building and nurturing online communities around your brand.</p>
+                <div class="service-link" onclick="openModal('Community Manager', 'fas fa-comments', 
+                'Community management fosters engagement and relationships among your brand\'s audience.',
+                ['Community strategy', 'Content planning', 'Engagement tactics', 'Moderation', 'Event coordination', 'Feedback collection'],
+                'I help brands build vibrant communities that drive loyalty, advocacy, and valuable customer insights.',
+                'Community building is an ongoing effort, with initial strategy taking 2-4 weeks and engagement growing over time.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 35 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+                <h3>Online Reputation Manager</h3>
+                <p>Monitoring and improving your brand's online reputation.</p>
+                <div class="service-link" onclick="openModal('Online Reputation Manager', 'fas fa-search-plus', 
+                'Online reputation management monitors and influences how your brand is perceived online.',
+                ['Reputation audit', 'Review monitoring', 'Response strategy', 'Content creation', 'Crisis management', 'Reporting'],
+                'I help protect and enhance your brand\'s online reputation through proactive monitoring and strategic response.',
+                'Reputation management is an ongoing service with immediate monitoring setup and long-term strategy implementation.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 36 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-bullhorn"></i>
+                </div>
+                <h3>Digital PR Specialist</h3>
+                <p>Securing online media coverage and building digital relationships.</p>
+                <div class="service-link" onclick="openModal('Digital PR Specialist', 'fas fa-bullhorn', 
+                'Digital PR focuses on earning online coverage and backlinks to boost visibility and authority.',
+                ['PR strategy', 'Media outreach', 'Press release writing', 'Relationship building', 'Crisis communications', 'Performance tracking'],
+                'I secure valuable digital coverage that enhances your brand\'s visibility and credibility online.',
+                'PR campaigns typically run for months, with initial outreach beginning within weeks of strategy development.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 37 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-chess-queen"></i>
+                </div>
+                <h3>Brand Strategist</h3>
+                <p>Development of comprehensive brand strategies for digital success.</p>
+                <div class="service-link" onclick="openModal('Brand Strategist', 'fas fa-chess-queen', 
+                'Brand strategy defines how your brand is positioned and perceived in the digital marketplace.',
+                ['Brand audit', 'Positioning development', 'Messaging framework', 'Visual identity guidance', 'Implementation planning', 'Performance measurement'],
+                'I create brand strategies that differentiate your business and resonate with your target audience across digital channels.',
+                'Brand strategy development typically takes 4-8 weeks, with implementation being an ongoing process.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 38 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <h3>E-commerce Marketing Manager</h3>
+                <p>Comprehensive marketing strategies for online stores.</p>
+                <div class="service-link" onclick="openModal('E-commerce Marketing Manager', 'fas fa-shopping-bag', 
+                'E-commerce marketing drives traffic, conversions, and repeat purchases for online stores.',
+                ['Omnichannel strategy', 'Product marketing', 'Retention programs', 'Seasonal campaigns', 'Performance analysis', 'Team coordination'],
+                'I develop comprehensive marketing strategies that help e-commerce businesses acquire and retain customers profitably.',
+                'E-commerce marketing is typically an ongoing service with seasonal planning and continuous optimization.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 39 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-store"></i>
+                </div>
+                <h3>Marketplace Optimization Specialist</h3>
+                <p>Optimization of product listings on Amazon, eBay, and other marketplaces.</p>
+                <div class="service-link" onclick="openModal('Marketplace Optimization Specialist', 'fas fa-store', 
+                'Marketplace optimization improves visibility and conversions for products sold on platforms like Amazon and eBay.',
+                ['Listing optimization', 'Keyword research', 'Image optimization', 'Review management', 'Advertising management', 'Competitor analysis'],
+                'I help your products stand out and convert better on major online marketplaces.',
+                'Marketplace optimization can show results within weeks, with ongoing management driving continuous improvement.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 40 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Mobile Marketing Specialist</h3>
+                <p>Strategies to reach and engage mobile users effectively.</p>
+                <div class="service-link" onclick="openModal('Mobile Marketing Specialist', 'fas fa-mobile-alt', 
+                'Mobile marketing focuses on reaching and engaging users on smartphones and tablets.',
+                ['App marketing', 'SMS campaigns', 'Mobile advertising', 'Location-based marketing', 'Mobile web optimization', 'Performance tracking'],
+                'I develop mobile marketing strategies that connect with users where they spend the most time - on their mobile devices.',
+                'Mobile marketing campaigns can launch quickly, with optimizations made based on performance data.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 41 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>Video Marketing Specialist</h3>
+                <p>Strategic use of video content across marketing channels.</p>
+                <div class="service-link" onclick="openModal('Video Marketing Specialist', 'fas fa-video', 
+                'Video marketing leverages engaging video content across platforms to build brand awareness and drive conversions.',
+                ['Video strategy', 'Content planning', 'Distribution strategy', 'Platform optimization', 'Performance tracking', 'Repurposing'],
+                'I help brands develop video content that resonates with their audience and achieves marketing objectives.',
+                'Video marketing is typically an ongoing effort with content produced regularly for maximum impact.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 42 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-film"></i>
+                </div>
+                <h3>Videographer / Video Editor</h3>
+                <p>Professional video production and editing for marketing purposes.</p>
+                <div class="service-link" onclick="openModal('Videographer / Video Editor', 'fas fa-film', 
+                'Professional video production and editing creates compelling visual content for marketing campaigns.',
+                ['Video concept development', 'Shooting', 'Editing', 'Color grading', 'Motion graphics', 'Format optimization'],
+                'I create high-quality video content that tells your brand story and engages your audience.',
+                'Video production projects can be completed within days or weeks depending on complexity.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 43 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-object-group"></i>
+                </div>
+                <h3>Motion Graphics Designer</h3>
+                <p>Creation of animated graphics and visual effects for marketing content.</p>
+                <div class="service-link" onclick="openModal('Motion Graphics Designer', 'fas fa-object-group', 
+                'Motion graphics combine graphic design and animation to create engaging visual content.',
+                ['Animation concept', 'Storyboarding', 'Motion design', 'Visual effects', 'Editing', 'Format optimization'],
+                'I create eye-catching motion graphics that bring your marketing content to life.',
+                'Motion graphics projects can be completed within days or weeks depending on complexity.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 44 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3>Graphic Designer</h3>
+                <p>Creation of visual content for digital and print marketing materials.</p>
+                <div class="service-link" onclick="openModal('Graphic Designer', 'fas fa-paint-brush', 
+                'Graphic design creates visual content that communicates your brand message effectively.',
+                ['Logo design', 'Marketing collateral', 'Social media graphics', 'Infographics', 'Brand guidelines', 'Print materials'],
+                'I design visually compelling graphics that reinforce your brand identity and marketing messages.',
+                'Graphic design projects can be completed within days or weeks depending on scope.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 45 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <h3>UX Designer</h3>
+                <p>Optimization of user experiences for websites and digital products.</p>
+                <div class="service-link" onclick="openModal('UX Designer', 'fas fa-user-check', 
+                'User experience (UX) design focuses on creating intuitive, user-friendly digital experiences.',
+                ['User research', 'Wireframing', 'Prototyping', 'Usability testing', 'Information architecture', 'Interaction design'],
+                'I design digital experiences that are intuitive, accessible, and enjoyable for your users.',
+                'UX design projects typically take weeks to months depending on scope and complexity.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 46 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3>UI Designer</h3>
+                <p>Creation of visually appealing and functional user interfaces.</p>
+                <div class="service-link" onclick="openModal('UI Designer', 'fas fa-palette', 
+                'User interface (UI) design creates the visual elements users interact with in digital products.',
+                ['Visual design', 'Style guides', 'Component libraries', 'Icon design', 'Responsive design', 'Design systems'],
+                'I create beautiful, functional interfaces that align with your brand and delight your users.',
+                'UI design projects typically take weeks to months depending on scope and complexity.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 47 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>UX/UI Designer</h3>
+                <p>Combined expertise in user experience and interface design.</p>
+                <div class="service-link" onclick="openModal('UX/UI Designer', 'fas fa-laptop-code', 
+                'UX/UI design combines user experience and interface design for comprehensive digital product design.',
+                ['User research', 'Wireframing', 'Prototyping', 'Visual design', 'Usability testing', 'Design systems'],
+                'I create digital products that are both beautiful to look at and intuitive to use.',
+                'UX/UI design projects typically take weeks to months depending on scope and complexity.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 48 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Web Developer (Marketing Focus)</h3>
+                <p>Development of marketing-focused websites with conversion optimization.</p>
+                <div class="service-link" onclick="openModal('Web Developer (Marketing Focus)', 'fas fa-code', 
+                'Marketing-focused web development builds websites designed to convert visitors into customers.',
+                ['Website development', 'Landing page creation', 'Conversion optimization', 'Technical SEO', 'Performance optimization', 'Maintenance'],
+                'I build fast, secure, and conversion-optimized websites that support your marketing goals.',
+                'Web development projects typically take weeks to months depending on scope and complexity.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 49 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <h3>Digital Project Manager</h3>
+                <p>Coordination and management of digital marketing projects.</p>
+                <div class="service-link" onclick="openModal('Digital Project Manager', 'fas fa-tasks', 
+                'Digital project management ensures marketing initiatives are delivered on time, on budget, and to specification.',
+                ['Project planning', 'Team coordination', 'Timeline management', 'Budget tracking', 'Risk management', 'Stakeholder communication'],
+                'I keep your digital marketing projects organized and on track for successful completion.',
+                'Project management is typically an ongoing service for the duration of specific projects or campaigns.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 50 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-address-card"></i>
+                </div>
+                <h3>CRM Marketing Specialist</h3>
+                <p>Strategic use of CRM systems for marketing automation and customer engagement.</p>
+                <div class="service-link" onclick="openModal('CRM Marketing Specialist', 'fas fa-address-card', 
+                'CRM marketing leverages customer relationship management systems to personalize and automate marketing.',
+                ['CRM strategy', 'Segmentation', 'Automation setup', 'Personalization', 'Performance tracking', 'Integration management'],
+                'I help you get the most from your CRM system to build stronger customer relationships through marketing.',
+                'CRM marketing setup typically takes 4-8 weeks, with ongoing optimization based on performance.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 51 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+                <h3>Customer Acquisition Specialist</h3>
+                <p>Strategies to attract and convert new customers cost-effectively.</p>
+                <div class="service-link" onclick="openModal('Customer Acquisition Specialist', 'fas fa-user-plus', 
+                'Customer acquisition focuses on attracting and converting new customers profitably.',
+                ['Channel strategy', 'Campaign development', 'Conversion optimization', 'Budget allocation', 'Performance analysis', 'Scaling'],
+                'I develop customer acquisition strategies that grow your business while maintaining positive ROI.',
+                'Customer acquisition is typically an ongoing effort with continuous testing and optimization.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 52 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3>Lead Generation Specialist</h3>
+                <p>Strategies to attract and capture qualified leads for your business.</p>
+                <div class="service-link" onclick="openModal('Lead Generation Specialist', 'fas fa-bullseye', 
+                'Lead generation focuses on attracting and capturing potential customers for your sales pipeline.',
+                ['Lead magnet creation', 'Landing page optimization', 'Form optimization', 'Lead nurturing', 'Qualification', 'Reporting'],
+                'I create lead generation systems that deliver a steady stream of qualified prospects to your business.',
+                'Lead generation campaigns can launch within weeks, with ongoing optimization improving results over time.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 53 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <h3>Digital Marketing Trainer</h3>
+                <p>Training and education on digital marketing strategies and tools.</p>
+                <div class="service-link" onclick="openModal('Digital Marketing Trainer', 'fas fa-chalkboard-teacher', 
+                'Digital marketing training educates teams and individuals on effective digital marketing practices.',
+                ['Training needs analysis', 'Curriculum development', 'Workshop delivery', 'One-on-one coaching', 'Resource creation', 'Assessment'],
+                'I help individuals and teams develop the digital marketing skills needed to drive business growth.',
+                'Training programs can range from one-day workshops to comprehensive multi-week courses.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 54 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-search-dollar"></i>
+                </div>
+                <h3>Marketing Research Analyst</h3>
+                <p>Data-driven research to inform marketing strategies and decisions.</p>
+                <div class="service-link" onclick="openModal('Marketing Research Analyst', 'fas fa-search-dollar', 
+                'Marketing research provides data and insights to inform strategic marketing decisions.',
+                ['Market analysis', 'Competitive research', 'Customer insights', 'Trend analysis', 'Data interpretation', 'Recommendation development'],
+                'I conduct research that helps you understand your market, customers, and opportunities for growth.',
+                'Research projects can range from quick analyses to comprehensive studies taking weeks or months.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 55 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Digital Marketing Consultant</h3>
+                <p>Strategic guidance and recommendations for digital marketing success.</p>
+                <div class="service-link" onclick="openModal('Digital Marketing Consultant', 'fas fa-briefcase', 
+                'Digital marketing consulting provides expert guidance to improve your marketing performance.',
+                ['Strategy development', 'Audit and assessment', 'Implementation planning', 'Performance review', 'Team guidance', 'Best practices'],
+                'I provide the expertise and perspective you need to maximize your digital marketing effectiveness.',
+                'Consulting engagements can range from one-time audits to ongoing advisory relationships.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 56 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Online Course Marketing Manager</h3>
+                <p>Specialized marketing strategies for online courses and educational products.</p>
+                <div class="service-link" onclick="openModal('Online Course Marketing Manager', 'fas fa-graduation-cap', 
+                'Online course marketing promotes educational products to the right students at the right time.',
+                ['Audience research', 'Launch strategy', 'Email sequences', 'Webinar marketing', 'Affiliate program', 'Retention campaigns'],
+                'I help course creators develop marketing strategies that attract and retain students effectively.',
+                'Course marketing includes both launch campaigns and ongoing student acquisition efforts.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 57 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3>Digital Partnership Manager</h3>
+                <p>Development and management of strategic digital partnerships.</p>
+                <div class="service-link" onclick="openModal('Digital Partnership Manager', 'fas fa-handshake', 
+                'Digital partnership management builds mutually beneficial relationships with other businesses.',
+                ['Partner identification', 'Outreach strategy', 'Deal negotiation', 'Program management', 'Performance tracking', 'Relationship nurturing'],
+                'I help you develop partnerships that expand your reach and create new opportunities for growth.',
+                'Partnership development is typically an ongoing effort with relationships building over time.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 58 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>ASO Specialist</h3>
+                <p>App Store Optimization to improve mobile app visibility and downloads.</p>
+                <div class="service-link" onclick="openModal('ASO Specialist', 'fas fa-mobile-alt', 
+                'App Store Optimization (ASO) improves visibility and conversions in mobile app stores.',
+                ['Keyword research', 'Title and description optimization', 'Screenshot optimization', 'Icon testing', 'Review management', 'Competitor analysis'],
+                'I help your app stand out in crowded app stores to drive more organic downloads.',
+                'ASO optimizations can show results within weeks, with ongoing management driving continuous improvement.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 59 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-podcast"></i>
+                </div>
+                <h3>Podcast Marketing Specialist</h3>
+                <p>Promotion and growth strategies for podcasts.</p>
+                <div class="service-link" onclick="openModal('Podcast Marketing Specialist', 'fas fa-podcast', 
+                'Podcast marketing grows your audience and maximizes the impact of your podcast content.',
+                ['Launch strategy', 'Episode promotion', 'Cross-promotion', 'Sponsorship outreach', 'Community building', 'Performance tracking'],
+                'I help podcasters develop strategies to grow their audience and monetize their content effectively.',
+                'Podcast marketing is an ongoing effort that builds momentum over time with consistent execution.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 60 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Virtual Event Marketing Specialist</h3>
+                <p>Promotion and execution of successful virtual events.</p>
+                <div class="service-link" onclick="openModal('Virtual Event Marketing Specialist', 'fas fa-calendar-alt', 
+                'Virtual event marketing promotes and executes successful online events.',
+                ['Event strategy', 'Promotion planning', 'Registration optimization', 'Email sequences', 'Sponsorship management', 'Post-event follow-up'],
+                'I help you plan and promote virtual events that attract your target audience and achieve your objectives.',
+                'Virtual event marketing typically spans several weeks before and after each event.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 61 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-facebook"></i>
+                </div>
+                <h3>Facebook Community Group Manager</h3>
+                <p>Growth and engagement strategies for Facebook Groups.</p>
+                <div class="service-link" onclick="openModal('Facebook Community Group Manager', 'fab fa-facebook', 
+                'Facebook Group management builds and engages communities around your brand.',
+                ['Group strategy', 'Content planning', 'Engagement tactics', 'Moderation', 'Growth initiatives', 'Analytics'],
+                'I help brands create thriving Facebook Groups that foster meaningful connections with their audience.',
+                'Group management is an ongoing service with community growth building over time.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 62 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <h3>Instagram Reels Content Strategist</h3>
+                <p>Strategic content creation for Instagram Reels to maximize reach and engagement.</p>
+                <div class="service-link" onclick="openModal('Instagram Reels Content Strategist', 'fab fa-instagram', 
+                'Instagram Reels strategy creates short-form video content optimized for maximum reach and engagement.',
+                ['Content strategy', 'Trend analysis', 'Creative direction', 'Hashtag strategy', 'Posting schedule', 'Performance tracking'],
+                'I help brands develop Reels content that resonates with their audience and grows their Instagram presence.',
+                'Reels strategy is typically an ongoing service with content produced regularly for best results.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 63 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-youtube"></i>
+                </div>
+                <h3>YouTube Shorts Growth Specialist</h3>
+                <p>Growth strategies for YouTube Shorts to expand reach and subscribers.</p>
+                <div class="service-link" onclick="openModal('YouTube Shorts Growth Specialist', 'fab fa-youtube', 
+                'YouTube Shorts strategy creates short-form vertical video content optimized for discovery and growth.',
+                ['Content strategy', 'Trend participation', 'Thumbnail optimization', 'Hashtag strategy', 'Posting schedule', 'Performance analysis'],
+                'I help creators and brands leverage YouTube Shorts to grow their audience and channel.',
+                'Shorts strategy is typically an ongoing service with content produced regularly for best results.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 64 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-tiktok"></i>
+                </div>
+                <h3>TikTok Content Creator (Brand Focus)</h3>
+                <p>Brand-aligned TikTok content creation to engage target audiences.</p>
+                <div class="service-link" onclick="openModal('TikTok Content Creator (Brand Focus)', 'fab fa-tiktok', 
+                'Brand-focused TikTok content creation produces authentic, engaging videos that represent your brand.',
+                ['Content planning', 'Video creation', 'Trend participation', 'Hashtag strategy', 'Community engagement', 'Performance tracking'],
+                'I create TikTok content that authentically represents your brand while resonating with the platform\'s audience.',
+                'Content creation is typically an ongoing service with regular posting for maximum impact.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 65 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>Influencer Talent Manager</h3>
+                <p>Management and development of influencer talent and partnerships.</p>
+                <div class="service-link" onclick="openModal('Influencer Talent Manager', 'fas fa-star', 
+                'Influencer talent management represents and develops influencers for brand partnerships.',
+                ['Talent scouting', 'Contract negotiation', 'Brand partnership development', 'Content strategy', 'Performance tracking', 'Career guidance'],
+                'I help influencers build their personal brands and secure profitable partnerships.',
+                'Talent management is an ongoing service with relationships developing over time.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 66 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-ad"></i>
+                </div>
+                <h3>Social Media Advertising Copywriter</h3>
+                <p>Specialized copywriting for social media ad campaigns.</p>
+                <div class="service-link" onclick="openModal('Social Media Advertising Copywriter', 'fas fa-ad', 
+                'Social media ad copywriting creates compelling text for paid social campaigns.',
+                ['Ad copywriting', 'Headline testing', 'Call-to-action optimization', 'Audience-specific messaging', 'A/B testing', 'Performance analysis'],
+                'I write social media ad copy that grabs attention and drives conversions.',
+                'Ad copywriting projects can be completed within days or weeks depending on volume.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 67 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-hashtag"></i>
+                </div>
+                <h3>Hashtag Strategy Specialist</h3>
+                <p>Strategic hashtag research and implementation for social media growth.</p>
+                <div class="service-link" onclick="openModal('Hashtag Strategy Specialist', 'fas fa-hashtag', 
+                'Hashtag strategy increases the reach and discoverability of your social media content.',
+                ['Hashtag research', 'Competitive analysis', 'Performance tracking', 'Campaign-specific strategies', 'Branded hashtag development', 'Best practices'],
+                'I develop hashtag strategies that help your content reach the right audience on social platforms.',
+                'Hashtag strategy can be developed within weeks, with ongoing optimization based on performance.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 68 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <h3>Digital Campaign Coordinator</h3>
+                <p>Coordination and execution of integrated digital marketing campaigns.</p>
+                <div class="service-link" onclick="openModal('Digital Campaign Coordinator', 'fas fa-calendar-check', 
+                'Digital campaign coordination ensures all elements of your marketing campaigns work together seamlessly.',
+                ['Timeline management', 'Asset coordination', 'Team communication', 'Platform setup', 'Performance tracking', 'Reporting'],
+                'I keep your digital marketing campaigns organized and on track for successful execution.',
+                'Campaign coordination is typically an ongoing service for the duration of specific campaigns.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 69 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-funnel-dollar"></i>
+                </div>
+                <h3>Digital Sales Funnel Specialist</h3>
+                <p>Design and optimization of conversion-focused sales funnels.</p>
+                <div class="service-link" onclick="openModal('Digital Sales Funnel Specialist', 'fas fa-funnel-dollar', 
+                'Sales funnel design creates optimized paths that guide prospects toward purchase.',
+                ['Funnel strategy', 'Landing page design', 'Email sequence setup', 'Upsell/cross-sell integration', 'Conversion optimization', 'Analytics'],
+                'I design sales funnels that efficiently convert visitors into paying customers.',
+                'Funnel setup typically takes 2-4 weeks, with ongoing optimization based on performance.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+            
+            <!-- Service 70 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-store"></i>
+                </div>
+                <h3>Social Commerce Manager</h3>
+                <p>Strategies to drive sales directly through social media platforms.</p>
+                <div class="service-link" onclick="openModal('Social Commerce Manager', 'fas fa-store', 
+                'Social commerce enables shopping directly through social media platforms.',
+                ['Platform strategy', 'Shop setup', 'Product listing', 'Promotion planning', 'Performance tracking', 'Optimization'],
+                'I help brands leverage social commerce features to drive sales directly from social platforms.',
+                'Social commerce setup takes 2-4 weeks, with ongoing management driving continuous sales growth.')">Learn More <i class="fas fa-arrow-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Modal -->
+    <div class="modal" id="serviceModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i id="modalIcon"></i>
+                </div>
+                <div class="modal-title">
+                    <h2 id="modalServiceTitle"></h2>
+                    <p id="modalServiceDescription"></p>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h3>What I Offer</h3>
+                    <ul id="serviceFeatures">
+                        <!-- Features will be added here by JavaScript -->
+                    </ul>
+                </div>
+                <div class="modal-section">
+                    <h3>How It Works</h3>
+                    <p id="serviceProcess"></p>
+                    <h3>Timeline</h3>
+                    <p id="serviceTimeline"></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="section-title">
+            <h2>Our Digital Success Stories</h2>
+            <p>Just hire us and see our works and transformative digital marketing campaigns that delivered exceptional results for clients across industries.</p>
+        </div>
+        <div class="portfolio-grid">
+            <!-- Portfolio Item 1 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80" alt="SEO Campaign">
+                <div class="portfolio-overlay">
+                    <h3>Organic Traffic Growth</h3>
+                    <p>Increased organic traffic by 320% for an e-commerce brand through comprehensive SEO strategy.</p>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 2 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Social Media Campaign">
+                <div class="portfolio-overlay">
+                    <h3>Social Media Expansion</h3>
+                    <p>Grew Instagram following from 0 to 50k in 3 months with engaging content strategy.</p>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 3 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="PPC Campaign">
+                <div class="portfolio-overlay">
+                    <h3>PPC Optimization</h3>
+                    <p>Reduced cost per acquisition by 65% while increasing conversions by 40%.</p>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 4 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Content Marketing">
+                <div class="portfolio-overlay">
+                    <h3>Content Marketing</h3>
+                    <p>Developed content strategy that generated 15,000 monthly visitors within 6 months.</p>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 5 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Email Marketing">
+                <div class="portfolio-overlay">
+                    <h3>Email Automation</h3>
+                    <p>Implemented email sequences that increased repeat purchases by 28%.</p>
+                </div>
+            </div>
+            
+            <!-- Portfolio Item 6 -->
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Full Funnel">
+                <div class="portfolio-overlay">
+                    <h3>Full Funnel Strategy</h3>
+                    <p>Developed complete digital marketing funnel that increased revenue by 210%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-title">
+            <h2>Client Success Stories</h2>
+            <p>Don't just take our word for it - hear what our clients have to say about working with us.</p>
+        </div>
+        <div class="testimonials-slider">
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <p>Working with DigitalPro transformed our online presence. Their SEO strategy took us from page 5 to the top 3 results for our key terms within 6 months, resulting in a 180% increase in qualified leads.</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">
+                        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sarah Johnson">
+                    </div>
+                    <div class="author-info">
+                        <h4>Sarah Johnson</h4>
+                        <p>CEO, TechSolutions</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <p>The social media team completely revamped our Instagram strategy. We went from 2,000 followers to over 50,000 in just 4 months, with engagement rates that are 3x industry average.</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen">
+                    </div>
+                    <div class="author-info">
+                        <h4>Michael Chen</h4>
+                        <p>Marketing Director, FashionForward</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <p>Their PPC expertise helped us reduce our customer acquisition cost by 42% while increasing conversion rates. The data-driven approach and constant optimization delivered real results.</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Jessica Williams">
+                    </div>
+                    <div class="author-info">
+                        <h4>Jessica Williams</h4>
+                        <p>E-commerce Manager, HomeGoods</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <h2>Ready to Transform Your Digital Presence?</h2>
+        <p>Let's discuss how we can help you achieve your business goals with cutting-edge digital marketing strategies.</p>
+        <button class="cta-btn">Schedule Free Consultation</button>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>About DigitalPro</h3>
+                <p>We're a premier digital marketing agency dedicated to helping businesses grow through innovative, data-driven strategies that deliver measurable results.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> SEO & Content Marketing</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Social Media Management</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> PPC Advertising</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Email Marketing</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Conversion Optimization</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="#portfolio"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                    <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-map-marker-alt"></i> Bangladesh,Dhaka,Jurain</a></li>
+                    <li><a href="tel:+8801970320705"><i class="fas fa-phone"></i> +8801970320705</a></li>
+                    <li><a href="mailto:marufhossen01970320@gmail.com"><i class="fas fa-envelope"></i> marufhossen01970320@gmail.com</a></li>
+                    <li><a href="#"><i class="fas fa-clock"></i> Sat-Fri: 9AM - 6PM</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 DigitalPro. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+        
+        <div class="footer-wave"></div>
+    </footer>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+        <div class="scroll-dot active" data-section="home"></div>
+        <div class="scroll-dot" data-section="services"></div>
+        <div class="scroll-dot" data-section="portfolio"></div>
+        <div class="scroll-dot" data-section="testimonials"></div>
+        <div class="scroll-dot" data-section="contact"></div>
+    </div>
+
+    <script>
+        // Header Scroll Effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            
+            // Update scroll indicator
+            updateScrollIndicator();
+        });
+
+        // Smooth Scrolling for Navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animated Counter for Stats
+        const counters = document.querySelectorAll('.stat-number');
+        const speed = 200;
+        
+        function animateCounters() {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-count');
+                const count = +counter.innerText;
+                const increment = target / speed;
+                
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(animateCounters, 1);
+                } else {
+                    counter.innerText = target;
+                }
+            });
+        }
+        
+        // Intersection Observer for Counters
+        const statsSection = document.querySelector('.stats');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        observer.observe(statsSection);
+
+        // Scroll Indicator Update
+        function updateScrollIndicator() {
+            const sections = document.querySelectorAll('section');
+            const scrollPosition = window.scrollY + 100;
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    document.querySelector(`.scroll-dot[data-section="${sectionId}"]`).classList.add('active');
+                } else {
+                    document.querySelector(`.scroll-dot[data-section="${sectionId}"]`).classList.remove('active');
+                }
+            });
+        }
+        
+        // Click Event for Scroll Dots
+        document.querySelectorAll('.scroll-dot').forEach(dot => {
+            dot.addEventListener('click', function() {
+                const sectionId = this.getAttribute('data-section');
+                document.getElementById(sectionId).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Create Floating Particles
+        function createParticles() {
+            const particlesContainer = document.querySelector('.particles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Random properties
+                const size = Math.random() * 5 + 2;
+                const posX = Math.random() * window.innerWidth;
+                const posY = Math.random() * window.innerHeight;
+                const delay = Math.random() * 5;
+                const duration = Math.random() * 10 + 10;
+                const opacity = Math.random() * 0.5 + 0.1;
+                
+                // Apply styles
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${posX}px`;
+                particle.style.top = `${posY}px`;
+                particle.style.opacity = opacity;
+                particle.style.animation = `float ${duration}s ease-in-out ${delay}s infinite`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+        
+        createParticles();
+
+        // Testimonial Slider
+        let currentTestimonial = 0;
+        const testimonials = document.querySelectorAll('.testimonial-slide');
+        
+        function showTestimonial(index) {
+            testimonials.forEach((testimonial, i) => {
+                testimonial.style.display = i === index ? 'block' : 'none';
+            });
+        }
+        
+        function nextTestimonial() {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            showTestimonial(currentTestimonial);
+        }
+        
+        // Auto-rotate testimonials
+        setInterval(nextTestimonial, 5000);
+        showTestimonial(0);
+
+        // Typewriter Effect
+        const typewriterElement = document.getElementById('typewriter');
+        const words = ["Brand", "Traffic", "Revenue", "Visibility", "Engagement"];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let typingSpeed = 150;
+        
+        function typeWriter() {
+            const currentWord = words[wordIndex];
+            
+            if (isDeleting) {
+                typewriterElement.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+                typingSpeed = 75;
+            } else {
+                typewriterElement.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+                typingSpeed = 150;
+            }
+            
+            if (!isDeleting && charIndex === currentWord.length) {
+                isDeleting = true;
+                typingSpeed = 2000; // Pause at end of word
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+                typingSpeed = 500; // Pause before typing next word
+            }
+            
+            setTimeout(typeWriter, typingSpeed);
+        }
+        
+        // Start the typewriter effect
+        setTimeout(typeWriter, 1000);
+
+        // Modal Functions
+        function openModal(title, icon, description, features, process, timeline) {
+            const modal = document.getElementById('serviceModal');
+            document.getElementById('modalServiceTitle').textContent = title;
+            document.getElementById('modalIcon').className = icon;
+            document.getElementById('modalServiceDescription').textContent = description;
+            document.getElementById('serviceProcess').textContent = process;
+            document.getElementById('serviceTimeline').textContent = timeline;
+            
+            const featuresList = document.getElementById('serviceFeatures');
+            featuresList.innerHTML = '';
+            features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                featuresList.appendChild(li);
+            });
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal() {
+            const modal = document.getElementById('serviceModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Close modal when clicking outside content
+        window.onclick = function(event) {
+            const modal = document.getElementById('serviceModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
